@@ -19,6 +19,7 @@ python3 manage.py runserver
 Optional for development:  If you want to see the API server from a browser, go to [http://127.0.0.1:8000/](http://127.0.0.1:8000/).  You do not need to open this URL to use the client.  
 
 #### Specifics of API requests
+```
 GET /   
 HTTP 200 OK   
 Allow: GET, HEAD, OPTIONS  
@@ -32,3 +33,4 @@ Vary: Accept
     "query-results": "http://127.0.0.1:8000/query-results/",  
     "matches": "http://127.0.0.1:8000/matches/" . 
 }
+```
