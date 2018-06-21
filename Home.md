@@ -1,9 +1,3 @@
-TODO:
-- Top-level description
-- Getting Started step-by-step example
-
-----
-
 ## Welcome to the video-query-home wiki!
 
 Software for agile example-driven search of video datasets. 
