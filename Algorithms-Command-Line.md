@@ -1,15 +1,14 @@
-## Steps
-
-- [set up environment variables](https://github.com/PARC-projects/video-query-algorithms/wiki/Command-Line/_edit#set-up-environment-variables)
-- [build_wof_clips.py](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#build_wof_clipspy)
-- [calcSig_wOF_ensemble.sh](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#calcsig_wof_ensemblesh)
-- [create_db.py](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#create_dbpy)
-- [load_db.py](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#load_dbpy)
-- [compute_similarities.py](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#compute_similaritiespy)
-  - [compute_similarities](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#compute_similarities)
-  - [compute_score](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#compute_score)
-  - [determine_matches](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#determine_matches)
-  - [optimize_weights](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line#optimize_weights)
+### Steps
+1. [Set up environment variables](#set-up-environment-variables)
+2. [Build WOF Clips](#build_wof_clipspy)
+3. [Calc sig WOF ensemble](#calcsig_wof_ensemblesh)
+4. [Create DB](#create_dbpy)
+5. [Load DB](#load_dbpy)
+6. Compute
+   1.  [Similarities](#compute_similarities)
+   2. [Score](#compute_score)
+   3. [Determine matches](#determine_matches)
+   4. [Optimize weights](#optimize_weights)
 
 ### set up environment variables
 If these variables have not already been set:  
