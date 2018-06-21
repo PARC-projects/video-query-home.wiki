@@ -3,7 +3,7 @@
 
 ### Setup
 
-Navigate to the project's root directory `./video-query`.  
+Navigate to the project's root directory `./video-query-client-web`.  
 To set up the client portion of this project, open an elevated terminal and install the Angular CLI globally.
 
 ```bash
