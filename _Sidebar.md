@@ -1,3 +1,3 @@
 - [Home](https://github.com/PARC-projects/video-query-home/wiki/Home)
 - [Web Client](https://github.com/PARC-projects/video-query-home/wiki/Web-Client)
-  - [Dev/Production](https://github.com/PARC-projects/video-query-home/wiki/Running-development-and-production-servers)
+  - [Setup](https://github.com/PARC-projects/video-query-home/wiki/Web-Client-Setup)
