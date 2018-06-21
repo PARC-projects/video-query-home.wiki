@@ -2,12 +2,9 @@
 
 Software for agile example-driven search of video datasets. 
 
-_**How it works:**_ The user provides an example of a
-video clip of interest, and the software searches for and returns examples of similar clips. 
-The user then gives feedback
-on which results match the user's intended search goal. Based on the user's feedback, the software performs another 
-round of search. After a reasonable number of rounds, the design intent is for the software to be able to 
-query the entire dataset for all matching clips and achieve a high degree of accuracy. 
+The Video Query app enables agile, user-in-the-loop mining of video datasets. Rather than requiring an upfront specification of actions and investment in labeling data for those actions, Video Query embraces early exploration by a user of evolving questions and ideas. The effort spent increases only as the user iterates to, focuses down on, and validates a particular line of inquiry. This app enables agile browsing through a large dataset, in order to discover and zoom in on relevant data in a dynamic and interactive way.
+
+_**How it works:**_ A user of the Video Query app begins by providing an example of interest, in the form of one or a small number of video clips. For instance, the example clip could be a forward-looking dash cam of a vehicle stopping for pedestrians. The user receives back a small sample of possible matches, and after inspecting these candidates, the expert scores them and requests a refined search. The refined search returns a new sample of candidates that reflects the scoring in the previous round. After enough iterations are conducted to satisfy the expert, the final video search criterion is used to retrieve all matches in the dataset of interest. Following up on the above instance, these matches could be all video clips where a vehicle stops for pedestrians at a marked crosswalk, or even more specifically at a marked crosswalk in clear weather.
 
 The collaborative search approach
 is more agile than conventional supervised learning of video actions.  It does not require an upfront specification
