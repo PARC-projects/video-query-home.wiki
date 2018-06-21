@@ -53,7 +53,7 @@ using the secrets.sh file in the video-query-api main repository.
   - dev = Can be omitted.
 - API_CORS_ORIGIN_WHITELIST
   - dev = Can be omitted.
-  - production = Set to any domain that is accessing the API other than the API's deployed domain. For example, a deployment instance of the [Video Query Client](https://github.com/PARC-projects/video-query) project would require its accompanying domain to be listed here. 
+  - production = Set to any domain that is accessing the API other than the API's deployed domain. For example, a deployment instance of the [web client](https://github.com/PARC-projects/video-query-client-web) project would require its accompanying domain to be listed here. 
 - API_DB_NAME
   - set to the name of the PostgreSQL database set up for this API
 - API_DB_USER
