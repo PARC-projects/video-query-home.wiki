@@ -26,6 +26,14 @@ The API can also be used independently of the front end.
 
 ![High level software architecture](https://github.com/PARC-projects/video-query-home/blob/documentation/high-level-architecture.png)
 
+## Getting started
+
+Clone the following three Video Query repositories on appropriate servers:
+- [Video Query Client](https://github.com/PARC-projects/video-query-client-web)
+- [Video Query API](https://github.com/PARC-projects/video-query-api)
+- [Video Query Algorithms](https://github.com/PARC-projects/video-query-algorithms)
+
+Then follow the instructions below for setting up and running each server:
 
 - [Web Client](Web-Client)
   - [Setup](Web-Client-Setup)
