@@ -35,4 +35,4 @@ python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-result
 
 ### Seeding Features
 
-For more information on seeding the database with Features, please head on over to the [Video Query Algorithms wiki](https://github.com/fetorres/video-query-algorithms/wiki).
+For more information on seeding the database with Features, please head on over to the [Video Query Algorithms wiki](algorithms).
