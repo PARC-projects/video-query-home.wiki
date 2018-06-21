@@ -1,10 +1,10 @@
-After reading this description of the pipeline, go to [Command Line Instructions](https://github.com/fetorres/video-query-algorithms/wiki/Command-Line-Instructions).  
+After reading this description of the pipeline, go to [Command Line Instructions](Algorithms-Command-Line).  
 
 The pipeline uses [Temporal Segment Networks (TSN)](https://github.com/yjxiong/temporal-segment-networks) code.
 
 ### Environment variables
 - TSN_ROOT - the main TSN directory
-- TSN_ENVIRON - the name of the conda environment for TSN calculations, if a conda environment is being used.  If not, the virtual environment for TSN code needs to be set up before running this pipeline. Our conda environment is documented [here (conda TSN environment)](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment).
+- TSN_ENVIRON - the name of the conda environment for TSN calculations, if a conda environment is being used.  If not, the virtual environment for TSN code needs to be set up before running this pipeline. Our conda environment is documented [here (conda TSN environment)](Algorithms-Conda).
 
 
 ### build_wof_clips.py
