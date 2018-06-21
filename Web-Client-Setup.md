@@ -1,10 +1,5 @@
-**Video Query** is an Angular 6+ client application. The client application is backed by the RESTful [Video Query API](https://github.com/fetorres/video-query-api), which needs to be running side by side with this project. 
+>**Video Query Web Client** is an Angular 6+ client application. The client application is backed by the RESTful [Video Query API](https://github.com/fetorres/video-query-api), which needs to be running side by side with this project. 
 
-- [Wiki Home](https://github.com/fetorres/video-query/wiki/Home)
-- [Setup](#setup)
-- [Development Server](#development-server)
-- [Build](#build-for-staging-and-production)
-- [Environment Variables](#env-keys)
 
 ### Setup
 
