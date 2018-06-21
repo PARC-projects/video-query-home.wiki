@@ -1,6 +1,6 @@
 Welcome to the video-query-home wiki!
 
-- [Web Client](Web-Client)
+- [Web Client](wiki/Web-Client)
   - [Setup](Web-Client-Setup)
 - [API](Api)
   - [Setup](Api-Setup)
