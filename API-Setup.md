@@ -1,0 +1,62 @@
+**Video Query API** was created using the [Django Rest Framework](http://www.django-rest-framework.org/) project. We strive to stay on the edge build of the Django platform. Accordingly, this project requires Python 3. 
+
+- [Dependecies](#dependencies)
+- [Environment Variables](#environment-variables)
+
+## Dependencies
+
+Start by installing the following packages.
+
+```bash
+pip install django
+pip install djangorestframework
+pip install markdown       # Markdown support for the browsable API.
+```
+
+Additional required packages, which will be flagged if missing when attempting to build the API:
+
+| Package|Version|
+| ------------- |:-------------:|
+|Django	|2.0.5|
+|Markdown|2.6.11|
+|Pillow|5.1.0|
+|django-cors-headers|2.2.0|
+|django-filter|1.1.0|
+|djangorestframework|3.8.2|
+|psycopg2|2.7.4|
+|pytz|2018.4|
+|coreapi|2.3.3|
+|pygments|2.2.0|
+
+## Environment Variables
+
+A number of environment variable are required for both dev and production.  
+One way to set these for development is to execute 
+ 
+```bash secrets.sh``` in Linux or  
+```source secrets.sh``` in MacOS,  
+
+using the secrets.sh file in the video-query-api main repository.
+
+- API_DEBUG
+  - dev: Set to `False`.
+  - production: Set to `True`.
+- API_SECRET_KEY
+  - dev: Any random number will do.
+  - production: Use a secret key that is unique to the deployment.
+- API_DB_HOST
+  - dev: Set to `localhost`
+  - production: Set to your deployment domain.
+- API_DB_PORT
+  - dev and production: Set to your instance of PostgreSQL deployment port.  In dev, this is typical `5432`.
+- ALLOWED_HOST
+  - dev = Can be omitted.
+- API_CORS_ORIGIN_WHITELIST
+  - dev = Can be omitted.
+  - production = Set to any domain that is accessing the API other than the API's deployed domain. For example, a deployment instance of the [Video Query Client](https://github.com/PARC-projects/video-query) project would require its accompanying domain to be listed here. 
+- API_DB_NAME
+  - set to the name of the PostgreSQL database set up for this API
+- API_DB_USER
+  - set to the PostgreSQL user name with access to the above database
+- API_DB_PASS
+  - password for the above PostgreSQL user
