@@ -29,7 +29,7 @@ python3 manage.py createsuperuser
 python3 manage.py loaddata 1-lookups
 ```
 
-5. In dev, you can seed some test data to get started. 
+5. In dev, you can seed some test data from our respository to get started. 
 
 ```bash
 python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
