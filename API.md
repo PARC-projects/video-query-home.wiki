@@ -6,7 +6,7 @@ Assuming the server and database have already been set up, execute
 ```bash
 python3 manage.py runserver
 ```
-Optional :  If you want to use the API development server from a browser, go to `http://127.0.0.1:8000/`. (For production, use the API production URL.)  You do not need to open this URL to use the client. There is full documentation of the API at the URL, including python and javascript code samples for calling each API endpoint.
+Optional :  If you want to use the API development server from a browser, go to the [API URL](http://127.0.0.1:8000/) (For production, use the production API URL.)  You do not need to open this URL to use the client. There is full documentation of the API at the URL, including python, javascript, and shell source code samples for calling each API endpoint.
 
 ### Primary API endpoints:
 ```
@@ -26,4 +26,4 @@ Vary: Accept
     "video-clips": "http://127.0.0.1:8000/video-clips/"
 }
 ```
-For full documentation, go to http://127.0.0.1:8000, log in, and click on "Documentation" in the navigation bar.
+For full documentation, go to [API URL](http://127.0.0.1:8000/) (For production, use the production API URL), log in, and click on "Documentation" in the navigation bar.
