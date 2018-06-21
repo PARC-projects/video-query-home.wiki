@@ -1,0 +1,38 @@
+The Video Query project uses [PostgresSQL](https://www.postgresql.org/) for it database needs. A default database is seeded and managed through [Django Migrations](https://docs.djangoproject.com/en/2.0/topics/migrations/).
+
+To create and setup your database, perform the following steps:
+
+1. Create a database named "**Video-Query**".  One can use a PostgreSQL management tool like pgAdmin, or within psql execute
+
+```bash
+CREATE DATABASE <database name>
+```
+
+2. Navigate to `..\video-query-api\src` and run the Django migrations.
+
+```bash
+python3 manage.py makemigrations
+python3 manage.py migrate
+```
+
+3. Create a Django [superuser](https://docs.djangoproject.com/en/2.0/intro/tutorial02/#creating-an-admin-user)
+
+```bash
+python3 manage.py createsuperuser
+```
+
+4. Regardless if you are deploying in dev or production, run the following fixture to load lookup tables. 
+
+```bash
+python3 manage.py loaddata 1-lookups
+```
+
+5. In dev, you can seed some test data to get started. 
+
+```bash
+python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
+```  
+
+### Seeding Features
+
+For more information on seeding the database with Features, please head on over to the [Video Query Algorithms wiki](https://github.com/fetorres/video-query-algorithms/wiki).
