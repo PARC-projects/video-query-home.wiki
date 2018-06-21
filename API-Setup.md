@@ -31,12 +31,6 @@ Additional required packages, which will be flagged if missing when attempting t
 ## Environment Variables
 
 A number of environment variable are required for both dev and production.  
-One way to set these for development is to execute 
- 
-```bash secrets.sh``` in Linux or  
-```source secrets.sh``` in MacOS,  
-
-using the secrets.sh file in the video-query-api main repository.
 
 - API_DEBUG
   - dev: Set to `False`.
@@ -60,3 +54,23 @@ using the secrets.sh file in the video-query-api main repository.
   - set to the PostgreSQL user name with access to the above database
 - API_DB_PASS
   - password for the above PostgreSQL user
+
+One way to set these for development is to execute 
+ 
+```bash secrets.sh``` in Linux or  
+```source secrets.sh``` in MacOS,  
+
+using a secrets.sh file in your local video-query-api main directory. Here is an example of 
+a secrets.sh file:
+
+```
+#!/usr/bin/env bash
+# on Mac, execute 'source secrets.sh' from command line
+export API_DEBUG='False'
+export API_SECRET_KEY='983471509835445'
+export API_DB_NAME='Video-Query'
+export API_DB_USER='username'
+export API_DB_PASS='some_clever_password'
+export API_DB_HOST='localhost'
+export API_DB_PORT='5432'
+```
