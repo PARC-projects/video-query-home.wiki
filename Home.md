@@ -4,6 +4,8 @@ Welcome to the video-query-home wiki!
   - Top-level description
   - Getting Started step-by-step example
 
+----
+
 - [Web Client](Web-Client)
   - [Setup](Web-Client-Setup)
 - [API](Api)
