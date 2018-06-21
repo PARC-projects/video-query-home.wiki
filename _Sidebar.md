@@ -1,2 +1,2 @@
-- [Web Client](https://github.com/fetorres/video-query-client-web/wiki/Home)
+- [Web Client](https://github.com/PARC-projects/video-query-home/wiki/Web-Client)
   - [Start dev or production server](https://github.com/PARC-projects/video-query-home/wiki/Running-development-and-production-servers)
