@@ -8,7 +8,9 @@ To create and setup your database, perform the following steps:
 CREATE DATABASE <database name>
 ```
 
-2. Navigate to `..\video-query-api\src` and run the Django migrations.
+2. Navigate to `..\video-query-api\src` and run the Django migrations. 
+(Note: The makemigrations command is only needed if you change the models or
+remove a migration after cloning our repository.)
 
 ```bash
 python3 manage.py makemigrations
