@@ -29,3 +29,8 @@ Vary: Accept
 }
 ```
 For full documentation, go to [API URL](http://127.0.0.1:8000/) (For production, use the production API URL), log in, and click on "Documentation" in the navigation bar.
+
+#### Pages
+
+ - [Set up server dependencies](https://github.com/PARC-projects//video-query-home/wiki/Api-Setup)
+ - [API Database Setup](https://github.com/PARC-projects//video-query-home/wiki/Api-Database)
