@@ -42,7 +42,7 @@ A number of environment variable are required for both dev and production.
   - dev: Set to `localhost`
   - production: Set to your deployment domain.
 - API_DB_PORT
-  - dev and production: Set to your instance of PostgreSQL deployment port.  In dev, this is typical `5432`.
+  - dev and production: Set to your instance of PostgreSQL deployment port.  For PostgreSQL, this is typically `5432`.
 - ALLOWED_HOST
   - dev = Can be omitted.
 - API_CORS_ORIGIN_WHITELIST
