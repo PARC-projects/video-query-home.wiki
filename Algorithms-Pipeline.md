@@ -1,4 +1,4 @@
-After reading this description of the pipeline, go to [Compute Video Features](../Algorithms-Compute-Features) to compute deep net embedded features for a video and load the features into the API database.  
+After reading this description of the pipeline, go to [Compute Video Features](Algorithms-Compute-Features) to compute deep net embedded features for a video and load the features into the API database.  
 ___
 ## Computing Features
 
