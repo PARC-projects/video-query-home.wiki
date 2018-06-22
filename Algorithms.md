@@ -26,7 +26,7 @@ You will be required to set the following Environment Variables to run this proj
 #### Pages
 
  - [Algorithms pipeline](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Pipeline)
- - [Command line instructions to compute features and load into API database](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Features)
+ - [Command line instructions to compute features and load into API database](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features)
  - [Database](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Database)
  - [Conda environment](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Conda)
  - [Broker](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Broker)
