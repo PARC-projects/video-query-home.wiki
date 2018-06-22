@@ -15,7 +15,10 @@ Video Query API uses Video Query Algorithms to search for and propose matching v
 
 You will be required to set the following Environment Variables to run this project
 
-- API_CLIENT_USERNAME
-- API_CLIENT_PASSWORD
+- API_CLIENT_USERNAME = a valid username for the API
+- API_CLIENT_PASSWORD = password for user API_CLIENT_USERNAME
 - [TSN_ROOT](Algorithms-Pipeline#environment-variables)
 - [TSN_ENVIRON](Algorithms-Pipeline#environment-variables)
+- BROKER_THREADING = True or False
+  *  True:  each time the broker queries the API for new jobs, a new broker thread is also launched
+  *  False: broker only checks once for jobs, then stops after executing any waiting jobs
