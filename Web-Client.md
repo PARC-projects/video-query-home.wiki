@@ -1,4 +1,5 @@
-### Front end for the Video Query app
+<h3 align=center>Front end for the Video Query app
+</h3>
 
 ### _Overview_  
 The Video Query app enables agile, user-in-the-loop mining of video datasets. Rather than requiring an upfront specification of actions and investment in labeling data for those actions, Video Query embraces early exploration by a user of evolving questions and ideas. The effort spent increases only as the user iterates to, focuses down on, and validates a particular line of inquiry. This app enables agile browsing through a large dataset, in order to discover and zoom in on relevant data in a dynamic and interactive way.  
