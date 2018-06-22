@@ -13,7 +13,7 @@ _**Software architecture:**_ The front end is an Angular 6.x web application. It
 which uses Video Query Algorithms to perform deep learning calculations. 
 The API can also be used independently of the front end. 
 
-![High level software architecture](https://github.com/PARC-projects/video-query-home/blob/documentation/high-level-architecture.png)
+![High level software architecture](https://github.com/PARC-projects/video-query-home/blob/master/high-level-architecture.png)
 
 ## Getting started
 
