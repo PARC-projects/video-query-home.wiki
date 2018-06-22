@@ -11,10 +11,22 @@
    4. [Optimize weights](#optimize_weights)
 
 ### set up environment variables
-If these variables have not already been set:  
-For MacOS,
-`source set_environ.sh`  
-For Linux, `bash set_environ.sh`
+One way to set these is to execute 
+ 
+```bash set_environ.sh``` in Linux or  
+```source set_environ.sh``` in MacOS,  
+
+using a set_environ.sh file in your local video-query-algorithms main directory. Here is an example of 
+a set_environ.sh file used for development:
+
+```
+#!/usr/bin/env bash
+export TSN_ROOT='/data/torres/temporal-segment-networks'
+export TSN_ENVIRON='TSN'
+export API_CLIENT_USERNAME='torres'
+export API_CLIENT_PASSWORD='fetorres'
+export BROKER_THREADING='True'
+```
 
 ### build_wof_clips.py
 
@@ -34,6 +46,7 @@ python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER --num_worker NUM_WORKER  -
     * The number of CPU's to spread the work across. 16 seems to be a good number if there are 16 or more videos and 16 or more CPU cores available, and fewer GPUs.  Higher is not always faster, as getting files on and off the GPUs can be rate limiting.  There will not be more CPU processes than the number of videos, so NUM_WORKER greater than the number of videos has no effect.
     * default = `16`
 *	errors.log can be substituted with a more specific name.  The program will not overwrite an existing file.
+*	Frames per second: the default is 15 fps. Add ```--fps nn``` to the command line for different frame rates.
 *	Run in the temporal segment networks directory within the [conda TSN environment](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment) (or equivalent virtualenv).
 
 ### calcSig_wOF_ensemble.sh
