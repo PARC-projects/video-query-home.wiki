@@ -32,7 +32,7 @@ Then follow the instructions below for setting up and running each server:
   - [Database](Api-Database)
 - [Algorithms](Algorithms)
   - [Pipeline](Algorithms-Pipeline)
-  - [Command Line](Algorithms-Compute-Video-Features)
+  - [Compute video features](Algorithms-Compute-Video-Features)
   - [Database](Algorithms-Database)
   - [Conda](Algorithms-Conda)
   - [Broker](Algorithms-Broker)
