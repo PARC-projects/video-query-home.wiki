@@ -7,6 +7,7 @@ To create and setup your database, perform the following steps:
 ```bash
 CREATE DATABASE <database name>
 ```
+Also, make sure the necessary environment variables are set, e.g. by sourcing a [secrets.sh file](https://github.com/PARC-projects/video-query-home/wiki/API-Setup/_edit#secretssh).
 
 2. Navigate to `..\video-query-api\src` and run the Django migrations. 
 (Note: The makemigrations command is only needed if you change the models or
