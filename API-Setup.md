@@ -55,7 +55,7 @@ A number of environment variable are required for both dev and production.
 - API_DB_PASS
   - password for the above PostgreSQL user
 
-One way to set these for development is to execute 
+One way to set these is to execute 
  
 ```bash secrets.sh``` in Linux or  
 ```source secrets.sh``` in MacOS,  
