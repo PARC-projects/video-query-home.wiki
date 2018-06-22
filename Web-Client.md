@@ -1,4 +1,4 @@
-<h3 align=center>Front end for the Video Query app
+<h3 align=center>Front end for the Video Query application
 </h3>
 
 ### _Overview_  
