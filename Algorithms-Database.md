@@ -1,4 +1,4 @@
-The **Video Query Algorithms** project uses [PostgresSQL](https://www.postgresql.org/) for it database needs. Of which is seeded and managed through [Django Migrations](https://docs.djangoproject.com/en/2.0/topics/migrations/). These migrations are currently apart of the [Video Query Api](https://github.com/fetorres/video-query-api) project. 
+The **Video Query Algorithms** project uses [PostgresSQL](https://www.postgresql.org/) for it database needs. In the Video Query project, the database is seeded and managed through [Django Migrations](https://docs.djangoproject.com/en/2.0/topics/migrations/). These migrations are currently a part of the [Video Query Api](https://github.com/fetorres/video-query-api) repository. 
 
 To set your database up, please follow the instructions located in the [API wiki](Api-Database).
 
