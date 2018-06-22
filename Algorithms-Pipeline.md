@@ -4,7 +4,7 @@ The pipeline uses [Temporal Segment Networks (TSN)](https://github.com/yjxiong/t
 
 ### Environment variables
 - TSN_ROOT - the main TSN directory
-- TSN_ENVIRON - the name of the conda environment for TSN calculations, if a conda environment is being used.  If not, the virtual environment for TSN code needs to be set up before running this pipeline. Our conda environment is documented [here (conda TSN environment)](Algorithms-Conda).
+- TSN_ENVIRON - the name of the conda environment for TSN calculations, if a conda environment is being used.  If not, the virtual environment for TSN code needs to be set up before running this pipeline. Our TSN conda environment is documented [here (conda TSN environment)](Algorithms-Conda).
 
 
 ### build_wof_clips.py
