@@ -7,7 +7,7 @@
   - [Database](Api-Database)
 - [Algorithms](Algorithms)
   - [Pipeline](Algorithms-Pipeline)
-  - [Compute video features](Algorithms-Compute-Video-Features)
+  - [Compute video features](Algorithms:-Compute-Video-Features)
   - [Database](Algorithms-Database)
   - [Conda](Algorithms-Conda)
   - [Broker](Algorithms-Broker)
