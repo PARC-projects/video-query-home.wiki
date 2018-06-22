@@ -61,7 +61,8 @@ bash calcSig_wOF_ensemble.sh SRC_FOLDER_2 OUT_FOLDER_2 NUM_WORKER
 
 
 ### load_db.py
-The API needs to be running for this program to work.
+The API needs to be running for this program to work.  
+*load_db.py* loads the "video_clips" and "features" tables.  Normally src_dir is the same as OUT_FOLDER_2 from step 3.
 
 ``` bash
 python load_db.py --help
@@ -85,5 +86,3 @@ optional arguments:
   --base_url BASE_URL   url for video query api, default="http://127.0.0.1:8000/"
 
 ```
-
-This program loads the "video_clips" and "features" tables.  Normally parent_dir is the same as OUT_FOLDER_2 from step 3.
