@@ -7,7 +7,7 @@ The Video Query Algorithms repository provides algorithms and code for
 * building a database of embedded CNN features from videos, 
 * brokering search requests from the Video Query application,
 * searching the database for video clips similar to a provided reference, and 
-* updating the weighted criterion for selecting matches.  
+* updating the weighted criteria for selecting matches.  
 
 Video Query API uses Video Query Algorithms to search for and propose matching video clips. Video Query Client is a frontend that uses endpoints at Video Query API.  Video Query API can also be used independently of Video Query Client. The broker in Video Query Algorithm polls the API for the process state of queries, and acts on those queries which are waiting for a new or revised set of matches.
 
