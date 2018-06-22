@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Web Client](Web-Client)
   - [Setup](Web-Client-Setup)
+  - [Example](Web-Client-Example)
 - [API](Api)
   - [Setup](Api-Setup)
   - [Database](Api-Database)
