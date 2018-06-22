@@ -61,7 +61,7 @@ One way to set these is to execute
 ```source secrets.sh``` in MacOS,  
 
 using a secrets.sh file in your local video-query-api main directory. Here is an example of 
-a secrets.sh file:
+a secrets.sh file used for development:
 
 ```
 #!/usr/bin/env bash
