@@ -22,3 +22,12 @@ You will be required to set the following Environment Variables to run this proj
 - BROKER_THREADING = True or False
   *  True:  each time the broker queries the API for new jobs, a new broker thread is also launched
   *  False: broker only checks once for jobs, then stops after executing any waiting jobs
+
+#### Pages
+
+ - [Algorithms pipeline](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Pipeline)
+ - [Command line instructions to compute features and load into API database](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Features)
+ - [Database](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Database)
+ - [Conda environment](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Conda)
+ - [Broker](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Broker)
+
