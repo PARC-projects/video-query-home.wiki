@@ -62,7 +62,7 @@ One way to set these is to execute
 
 using a secrets.sh file in your local video-query-api main directory. Here is an example of 
 a secrets.sh file used for development:
-
+#### secrets.sh:
 ```
 #!/usr/bin/env bash
 # on Mac, execute 'source secrets.sh' from command line
