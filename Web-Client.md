@@ -12,3 +12,4 @@ A user of the Video Query app begins by providing an example of interest, in the
 #### Pages
 
  - [Start development or production server](https://github.com/PARC-projects//video-query-home/wiki/Web-Client-Setup)
+ - [Example of using the Video Query application](https://github.com/PARC-projects//video-query-home/wiki/Web-Client-Example)
