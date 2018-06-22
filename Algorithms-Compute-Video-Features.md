@@ -23,7 +23,11 @@ export BROKER_THREADING='True'
 ```
 
 ### build_wof_clips.py
-
+Run in the temporal segment networks directory within the [conda TSN environment](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment) (or equivalent virtualenv):
+```bash
+cd TSN_ROOT
+```
+Run build_wof_clips.py:
 ```bash
 python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER --num_worker NUM_WORKER  --new_width 340 --new_height 256 2>local/errors.log
 ```
@@ -41,7 +45,6 @@ python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER --num_worker NUM_WORKER  -
     * default = `16`
 *	errors.log can be substituted with a more specific name.  The program will not overwrite an existing file.
 *	Frames per second: the default is 15 fps. Add ```--fps nn``` to the command line for different frame rates.
-*	Run in the temporal segment networks directory within the [conda TSN environment](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment) (or equivalent virtualenv).
 
 ### calcSig_wOF_ensemble.sh
 
