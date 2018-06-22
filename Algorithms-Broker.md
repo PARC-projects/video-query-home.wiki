@@ -4,7 +4,7 @@ The processes that compute matches for a query operate on two different query st
 2) Polls the API to get the latest query in a **new** or **revised** state.
 3) Hands the associated data to the `compute_matches.new_matches` and `compute_matches.revised_matches` functions.
 
-The broker can be executed in Python 2 or 3 and requires the [API](https://github.com/fetorres/video-query-api) to be running.
+The broker requires the [API](https://github.com/fetorres/video-query-api) to be running.  It currently can run in either python 2 or 3, but the intention is to code in python 3.
 
 ```bash
 python src\broker\broker.py
