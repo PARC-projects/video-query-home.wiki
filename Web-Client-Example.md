@@ -1,3 +1,80 @@
-Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.
+Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.  This video is a 10 frames per second video.
 
-TODO:  write out an example use case
+### 1. Video Query Algorithms:  create deep net features
+* If you have not already reviewed the Wiki pages for Video Query Algorithms, doing so now will make it easier to understand the following steps.
+* On an appropriate server enabled with GPU computing, put the sample video in a folder in the main TSN directory. In this example, we name the folder "stock-video/".  
+* Run build_wof_clips.py from the main TSN directory:
+
+``` 
+python tools/build_wof_clips.py stock-video/ stock-video-clips/ --num_worker 1 --new_width 340 --new_height 256 --fps 30 2>local/errors_stock_video.log 
+```
+
+* Create features for the clips by running
+
+```
+bash scripts/calcSig_wOF_ensemble.sh stock-video-clips/ stock-video-clips_features/ 32
+```
+
+* Move the "stock-video-clips_features/" directory, with all contents, to "video-query-algorithms/data/features/". 
+
+### 2. Start the Video Query API
+* Refer to the [API Wiki pages](https://github.com/PARC-projects/video-query-home/wiki/Api)
+ for setting up and running the API server.
+
+### 3. Load the features for the sample.mp4 video into the API database
+* From "video-query-algorithms/src/" on the algorithms server, run
+```
+python load_db.py ../data/features/stock-video-clips_features/
+```
+The features and video clips for the sample video should now be in the database, as well as a record for the sample video.
+
+### 4. Start the Video Query Algorithms broker  
+``` python broker.py```
+
+### 5. Start the Video Query Client web server and log in from a browser
+* Refer to the [Client Wiki pages](https://github.com/PARC-projects/video-query-home/wiki/Web-Client)
+ for setting up and running the client web server.
+* In a browser, go to the URL for the web application, e.g. http://localhost:4200/ for a development server, and log in.
+
+### 4. Verify the sample video record
+* In the Client, click on "Admin" in the navigation bar at the top of the window. 
+* Then click on "Videos", and in the list of videos, click on "DowntownBrooklynDrive_480p". 
+* Change the path to "sample.mp4" to match the name of the video as provided in the Video Client repository. 
+* Click "Save".
+
+### 5. Create a search set containing the sample video
+* In the client, click on "Admin" in the navigation bar at the top of the window. 
+* Then click on "Search sets", and from the Search Set page click on "ADD SEARCH SET" near the top right corner.
+* Give the search set a name, e.g. "sample video", select the "DowntownBrooklynDrive_480p" video, enter a duration of 10 (for 10 seconds), and click on "Save".  
+* For this example, the search set will only contain one video.  In general, searches can be over multiple videos.
+
+### 6. Start a new query
+* Return to the web application in a browser tab.
+* Select "New Query"
+* Fill in the form as shown below. In this example, our intention is to find clips where the vehicle has stopped and has pedestrians walking in front. The development of this application was funded in part by the US Dept. of Transportation Federal Highway Administration, for whom safety when vehicles and pedestrians interact is an important part of their overall safety mission.  
+![New Query screen](https://github.com/PARC-projects/video-query-home/example/images/NewQuery.png)
+* Note that the video goes to the reference time once it is entered. A user can either enter times or scroll through the video to select a reference time.
+* Once the New Query form is complete, click "Submit"
+
+### 7. Revise a query
+* Click on "Existing" in the top navigation bar, or click on "Existing Queries" at the "Home" page, to go to the list of existing queries. Find the name "sample query" as entered in the New Query form above, and click on it. If the broker is done computing candidate matches, then a screen like the following screen should come up, except without the circles filled in:  
+![Round 1](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise1.png) 
+* Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for non-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
+* The screen shown above is using chart option 1.  Options 2 and 3 are also available and can be selected by clicking the appropriate number below the chart.
+* When done with your feedback, click on "Submit".
+
+### 8. Repeat revisions of the query as needed
+* The intention is to perform a small number of rounds, until most of the suggested matches (green circle) are valid and most of the near matches (red circle) are invalid.
+* Below are screen captures of the subsequent two rounds performed by us. See if you agree with our selections for Valid and Invalid matches.  
+* Round 2:  Most suggested matches were judged to actually be Invalid for the intended purpose.
+![Round 2](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2.png) . 
+* Round 3:  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid.  
+![Round 3](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise3.png) . 
+
+### 9. Second example
+* In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.
+* Round 1:  
+![Round 1](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2-1.png) . 
+* Round 2:  
+![Round 2](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2-2.png) . 
+
