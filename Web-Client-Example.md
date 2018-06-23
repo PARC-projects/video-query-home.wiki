@@ -66,13 +66,13 @@ The features and video clips for the sample video should now be in the database,
 ### 8. Repeat revisions of the query as needed
 * The intention is to perform a small number of rounds, until most of the suggested matches (green circle) are valid and most of the near matches (red circle) are invalid.
 * Below are screen captures of the subsequent two rounds performed by us. See if you agree with our selections for Valid and Invalid matches.  
-* Round 2:  Most suggested matches were judged to actually be Invalid for the intended purpose.
+* Round 2:  Most suggested matches were judged to actually be Invalid for the intended purpose.  
 ![Round 2](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2.png) . 
 * Round 3:  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid.  
 ![Round 3](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise3.png) . 
 
 ### 9. Second example
-* In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.
+* In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.  
 * Round 1:  
 ![Round 1](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2-1.png) . 
 * Round 2:  
