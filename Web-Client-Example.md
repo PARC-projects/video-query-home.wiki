@@ -78,7 +78,7 @@ The features and video clips for the sample video should now be in the database,
  
 ![Round 2](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise2.png)   
 
-**Round 3:**  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid. See what results you get.  If there are more matches and near matches than the user-specified Max Matches to review, then the algorithm randomly chooses among all matches and near matches to display no more than Max Matches. Thus, your results might be different from the screen shot below, and you may take more rounds to converge to a result with high accuracy relative to the intended criteria.
+**Round 3:**  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid. See what results you get.  Since in this case there are more matches and near matches than the user-specified Max Matches to review, the algorithm randomly chooses among all matches and near matches to display no more than Max Matches. Thus, your results might be different from the screen shot below, and you may take more rounds to converge to a result with high accuracy relative to the intended criteria.
 
 ![Round 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise3.png)  
 
