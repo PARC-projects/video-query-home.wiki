@@ -1,4 +1,4 @@
-Below is the output of "conda list" from the TSN conda environment used when creating this repository.  Other environments compatible with this one could also be used.
+Below is the output of "conda list" from the TSN conda environment used for code in this repository that executes Temporal Segment Netowrks code.  Other environments compatible with this one could also be used.
 
 ```
 _nb_ext_conf .            0.3.0                    py27_0  
