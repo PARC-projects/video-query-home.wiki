@@ -7,5 +7,5 @@ To set your database up, please follow the instructions located in the [API wiki
 In dev, you might find a need to seed Feature data in your database.  For example, if you are not ready to create Features from your own video dataset, you can run the following to seed some data for evaluation. 
 
 ```bash
-python src/database/load_db.py
+python load_db.py ../data/features/stock-video-clips_features/
 ```
