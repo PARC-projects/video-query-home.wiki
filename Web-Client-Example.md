@@ -67,7 +67,7 @@ The features and video clips for the sample video should now be in the database,
 
 ![Round 1](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise1.png)  
 
-* Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for suggested non-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
+* Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for suggested near-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
 * When done with your feedback, click on "Submit".
 
 ### 8. Repeat revisions of the query as needed
@@ -78,11 +78,17 @@ The features and video clips for the sample video should now be in the database,
  
 ![Round 2](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise2.png)   
 
-**Round 3:**  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid.  
+**Round 3:**  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid. See what results you get.  If there are more matches and near matches than the user-specified Max Matches to review, then the algorithm randomly chooses among all matches and near matches to display no more than Max Matches. Thus, your results might be different from the screen shot below, and you may take more rounds to converge to a result with high accuracy relative to the intended criteria.
 
 ![Round 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise3.png)  
 
-* The screen shown above is using chart option 1.  Options 2 and 3 are also available and can be selected by clicking the appropriate number below the chart. Here are screen shots for Chart 2 and Chart 3 options:
+* The screen shown above is using chart option 1.  Options 2 and 3 are also available and can be selected by clicking the appropriate number below the chart. Here are screen shots for Chart 2 and Chart 3 options:  
+
+Chart 2 is a histogram view:
+![Chart 2](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise_Chart2.png)  
+
+Chart 3 is a tabular view - click on the tooltip (?) for more help:
+![Chart 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise_Chart3.png) 
 
 ### 9. Second example
 * In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.  
