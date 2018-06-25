@@ -52,13 +52,19 @@ The features and video clips for the sample video should now be in the database,
 * Return to the web application in a browser tab.
 * Select "New Query"
 * Fill in the form as shown below. In this example, our intention is to find clips where the vehicle has stopped and has pedestrians walking in front. The development of this application was funded in part by the US Dept. of Transportation Federal Highway Administration, for whom safety when vehicles and pedestrians interact is an important part of their overall safety mission.  
-![New Query screen](https://github.com/PARC-projects/video-query-home/tree/master/example/images/NewQuery.png)
+
+![New Query screen](https://github.com/PARC-projects/video-query-home/raw/master/example/images/NewQuery.png)  
+
 * Note that the video goes to the reference time once it is entered. A user can either enter times or scroll through the video to select a reference time.
 * Once the New Query form is complete, click "Submit"
 
 ### 7. Revise a query
 * Click on "Existing" in the top navigation bar, or click on "Existing Queries" at the "Home" page, to go to the list of existing queries. Find the name "sample query" as entered in the New Query form above, and click on it. If the broker is done computing candidate matches, then a screen like the following screen should come up, except without the circles filled in:  
-![Round 1](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise1.png) 
+
+**Round 1:**
+
+![Round 1](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise1.png)  
+
 * Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for non-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
 * The screen shown above is using chart option 1.  Options 2 and 3 are also available and can be selected by clicking the appropriate number below the chart.
 * When done with your feedback, click on "Submit".
@@ -66,15 +72,23 @@ The features and video clips for the sample video should now be in the database,
 ### 8. Repeat revisions of the query as needed
 * The intention is to perform a small number of rounds, until most of the suggested matches (green circle) are valid and most of the near matches (red circle) are invalid.
 * Below are screen captures of the subsequent two rounds performed by us. See if you agree with our selections for Valid and Invalid matches.  
-* Round 2:  Most suggested matches were judged to actually be Invalid for the intended purpose.  
-![Round 2](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2.png) . 
-* Round 3:  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid.  
-![Round 3](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise3.png) . 
+
+**Round 2:**  Most suggested matches were judged to actually be Invalid for the intended purpose.  
+ 
+![Round 2](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise2.png)   
+
+**Round 3:**  Now the query is working well. There are 10 "Valid" matches with only one match in between that we felt was invalid.  
+
+![Round 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise3.png)  
 
 ### 9. Second example
 * In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.  
-* Round 1:  
-![Round 1](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2-1.png) . 
-* Round 2:  
-![Round 2](https://github.com/PARC-projects/video-query-home/example/images/QueryRevise2-2.png) . 
+
+**Round 1:**  
+
+![Round 1](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise2-1.png)  
+
+**Round 2:**  
+
+![Round 2](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise2-2.png)  
 
