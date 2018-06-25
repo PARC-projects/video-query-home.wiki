@@ -37,7 +37,7 @@ The features and video clips for the sample video should now be in the database,
 * In a browser, go to the URL for the web application, e.g. http://localhost:4200/ for a development server, and log in.
 
 ### 4. Verify the sample video record
-* In the Client, click on "Admin" in the navigation bar at the top of the window. You may see a second longin screen.  Go ahead and log in as Admin.
+* In the Client, click on "Admin" in the navigation bar at the top of the window. You may see a second login screen.  Go ahead and log in as Admin.
 * Then click on "Videos", and in the list of videos, click on "DowntownBrooklynDrive_480p". 
 * Change the path to "sample.mp4" to match the name of the video as provided in the Video Client repository. 
 * Click "Save".
