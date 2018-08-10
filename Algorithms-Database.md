@@ -9,3 +9,5 @@ In dev, you might find a need to seed Feature data in your database.  For exampl
 ```bash
 python load_db.py ../data/features/stock-video-clips_features/
 ```
+After loading the features, a video record must also be created in the database with the name of the video, e.g.
+DowntownBrooklynDrive_480p
