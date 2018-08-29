@@ -5,6 +5,7 @@
 - [API](Api)
   - [Setup](Api-Setup)
   - [Database](Api-Database)
+  - [Tests](Api-Tests)
 - [Algorithms](Algorithms)
   - [Pipeline](Algorithms-Pipeline)
   - [Compute Video Features](Algorithms-Compute-Video-Features)
