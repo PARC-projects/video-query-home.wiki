@@ -23,7 +23,7 @@ You will be required to set the following Environment Variables to run this proj
   *  True:  each time the broker queries the API for new jobs, a new broker thread is also launched. this is the default.
   *  False: broker only checks once for jobs, then stops after executing any waiting jobs. Subsequent jobs won't be run until broker.py is manually run again, once per job.  This setting is for debugging.
 - COMPUTE_EPS = a small number, e.g. 0.000003
-- RANDOM_SEED = random integer for seeding the python random numbers. Setting this enables checking for reproducibility.
+- RANDOM_SEED = random integer for seeding the python random numbers. Setting this enables checking for reproducibility.  Example: "export RANDOM_SEED=73459912436"
 
 #### Pages
 
