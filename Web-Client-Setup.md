@@ -22,7 +22,8 @@ Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app w
 
 ### Build for staging and production
 
-Run `npm run build` to build the project. The build artifacts will be stored in the `./dist` directory.
+Run `npm run build` to build the project. The build artifacts will be stored in the `./dist` directory. <br/>
+Copy the `./dist` directory to the [production web server](https://angular.io/guide/deployment#production-servers) of your choice, such as an Apache, NGinx, IIS, or Firebase server, or a cloud provider of web hosting.
 
 ### API
 
