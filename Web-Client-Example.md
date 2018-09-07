@@ -43,19 +43,13 @@ The features and video clips for the sample video should now be in the database,
 ### 1. Log in from a browser
 * In a browser, go to the URL for the web application, e.g. http://localhost:4200/ for a development server, and log in.
 
-### 2. Verify the sample video record
-* In the Client, click on "Admin" in the navigation bar at the top of the window. You may see a second login screen.  Go ahead and log in as Admin.
-* Then click on "Videos", and in the list of videos, click on "DowntownBrooklynDrive_480p". 
-* Change the path to "sample.mp4" to match the name of the video as provided in the Video Client repository. 
-* Click "Save".
-* Close the Django admin browser tab.
-
 ### 3. Create a search set containing the sample video
-* In the client browser tab, click on "Admin" in the navigation bar at the top of the window. 
-* Then click on "Search sets", and from the Search Set page click on "ADD SEARCH SET" near the top right corner.
-* Give the search set a name, e.g. "sample video", select the "DowntownBrooklynDrive_480p" video, enter a duration of 10 (for 10 seconds), and click on "Save".  
-* For this example, the search set will only contain one video.  In general, searches can be over multiple videos.
-* Close the Django admin browser tab.
+![Search Set screen](https://github.com/PARC-projects/video-query-home/raw/master/example/images/SearchSet.png)
+* Click on "Search Sets" in the navigation bar at the top of the window. 
+* Then click on "Add New" near the top right corner.
+* Choose the "DowntownBrooklynDrive_480p" video in Search For Videos and click on "Add"
+* Give a name to the Search Set and click on Save
+* In general, search sets can have multiple videos, but we are including only one to keep this example simple.
 
 ### 4. Start a new query
 * Return to the browser tab for the web application.
