@@ -40,3 +40,4 @@ For testing during development, we have provided various fixtures. The data in t
 ```bash
 python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
 ```  
+[Expected "Existing Query" results using dev test fixtures](https://github.com/PARC-projects/video-query-home/wiki/Expected-%22Existing-Query%22-results-using-dev-test-fixtures)
