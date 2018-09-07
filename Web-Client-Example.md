@@ -43,7 +43,7 @@ The features and video clips for the sample video should now be in the database,
 ### 1. Log in from a browser
 * In a browser, go to the URL for the web application, e.g. http://localhost:4200/ for a development server, and log in.
 
-### 3. Create a search set containing the sample video
+### 2. Create a search set containing the sample video
 ![Search Set screen](https://github.com/PARC-projects/video-query-home/raw/master/example/images/SearchSet.png)
 * Click on "Search Sets" in the navigation bar at the top of the window. 
 * Then click on "Add New" near the top right corner.
@@ -51,7 +51,7 @@ The features and video clips for the sample video should now be in the database,
 * Give a name to the Search Set and click on Save
 * In general, search sets can have multiple videos, but we are including only one to keep this example simple.
 
-### 4. Start a new query
+### 3. Start a new query
 * Return to the browser tab for the web application.
 * Select "New Query"
 * Fill in the form as shown below. In this example, our intention is to find clips where the vehicle has stopped and has pedestrians walking in front. The development of this application was funded in part by the US Dept. of Transportation Federal Highway Administration, for whom safety when vehicles and pedestrians interact is an important part of their overall safety mission.  
@@ -61,7 +61,7 @@ The features and video clips for the sample video should now be in the database,
 * Note that the video goes to the reference time once it is entered. A user can either enter times or scroll through the video to select a reference time.
 * Once the New Query form is complete, click "Submit"
 
-### 5. Revise a query
+### 4. Revise a query
 * Click on "Existing" in the top navigation bar, or click on "Existing Queries" at the "Home" page, to go to the list of existing queries. Find the name "sample query" as entered in the New Query form above, and click on it. If the broker is done computing candidate matches, then a screen like the following screen should come up, except without the circles filled in:  
 
 **Round 1:**
@@ -71,7 +71,7 @@ The features and video clips for the sample video should now be in the database,
 * Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for suggested near-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
 * When done with your feedback, click on "Submit".
 
-### 6. Repeat revisions of the query as needed
+### 5. Repeat revisions of the query as needed
 * The intention is to perform a small number of rounds, until most of the suggested matches (green circle) are valid and most of the near matches (red circle) are invalid.
 * Below are screen captures of the subsequent two rounds performed by us. See if you agree with our selections for Valid and Invalid matches.  
 
@@ -91,7 +91,7 @@ Chart 2 is a histogram view:
 Chart 3 is a tabular view - click on the tooltip (?) for more help:
 ![Chart 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise_Chart3.png) 
 
-### 7. Second example
+### 6. Second example
 * In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.  
 
 **Round 1:**  
