@@ -35,7 +35,7 @@ python3 manage.py loaddata 1-lookups
 For more information on loading the database with video clip deep learning Features, please head on over to the [Video Query Algorithms wiki](algorithms).
 
 ### Development testing
-For testing during development, we have provided various fixtures. The data in these fixtures represents a mix of queries that should execute without errors and queries with different error states. These error states allow testing of whether the system is properly catching and reporting errors. You can seed this test data from our repository by executing the following:
+For testing during development, we have provided various fixtures. The data in these fixtures represents a mix of queries, some that should execute without errors and others that should give different error states. These error states allow testing of whether the system is properly catching and reporting errors. You can seed this test data from our repository by executing the following:
 
 ```bash
 python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
