@@ -1,6 +1,7 @@
-Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.  This video is a 10 frames per second video.
+Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.  This video is a 30 frames per second video.
 
-### Preliminary Step: Create deep net features using Video Query Algorithms<br/>(only needs to be done once for a video)
+### Preliminary Step: Create deep net features using Video Query Algorithms
+#### Only needs to be done once for each video
 * If you have not already reviewed the Wiki pages for Video Query Algorithms, doing so now will make it easier to understand the following steps.
 * On an appropriate server enabled with GPU computing, put the sample video in a folder in the main TSN directory. In this example, we name the folder "stock-video/".  
 * Run build_wof_clips.py from the main TSN directory:
