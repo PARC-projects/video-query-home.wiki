@@ -3,7 +3,7 @@ Here is an example of how to use the Video Query web application.  It uses the s
 ******************************
 ### Preliminary Steps before using the browser application: 
 ### (i)  Create deep net features using Video Query Algorithms
-#### Only needs to be done once for each video
+#### This has already been done for stock-video, and the results are provided in the github repository. This step only needs to be done once for each video. We show here how the features for the stock video were computed:
 * If you have not already reviewed the Wiki pages for Video Query Algorithms, doing so now will make it easier to understand the following steps.
 * On an appropriate server enabled with GPU computing, put the sample video in a folder in the main TSN directory. In this example, we name the folder "stock-video/".  
 * Run build_wof_clips.py from the main TSN directory:
