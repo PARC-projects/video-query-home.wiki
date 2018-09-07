@@ -1,5 +1,5 @@
 ### Steps
-0. [Set environment variables if not already set]
+0. [Set environment variables if not already set](Algorithms-Compute-Video-Features#0-set-environment-variables-if-not-already-set)
 1. [Build RGB and warped optical flow clips](#build_wof_clipspy)
 2. [Calculate features for video clips](#calcsig_wof_ensemblesh)
 3. [Load features and clips into the API database](#load_dbpy)
