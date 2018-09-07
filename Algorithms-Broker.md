@@ -2,9 +2,9 @@ The processes that compute matches for a query operate on two different query st
 
 1) Initiates a logical loop every n-seconds. (n is currently set to 5 by setting the LOOP_EXECUTION_TIME variable in broker.py)
 2) Polls the API to get the latest query in a **new** or **revised** state.
-3) Hands the associated data to the `compute_matches.new_matches` and `compute_matches.revised_matches` functions.
+3) Hands the associated data to the `compute_matches` function.
 
-The broker requires the [API](https://github.com/fetorres/video-query-api) to be running.  The broker currently runs in either python 2 or 3, but the intention is to code in python 3 going forward.
+The broker requires the [API](https://github.com/fetorres/video-query-api) to be running.  The broker runs in python 3.
 
 ```bash
 python src\broker\broker.py
