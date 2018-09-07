@@ -30,9 +30,9 @@ For each round, computes matches for a reference video clip, and loads them into
 
 #### steps:
 
- * _compute_similarities_: Computes ensemble averaged similarity values for the similarity between a given reference clip and all other clips. A separate ensemble-averaged similarity is computed for each TSN stream (e.g. rgb and warped optical flow).
- * _optimize_weights_: In ensemble scoring possible matches, the similarities for different TSN streams are weighted differently. This function adjusts the weighting based on user feedback. It also adjusts the threshold score for matches vs. non-matches. 
- * _compute_score_: Computes scores for candidate matches using the similarities for the match and the scoring weights for each TSN stream.
- * _select_matches_: Randomly selects matches and near matches for user review, keeping the total less than or equal to the maximum number specified by the user in the Video Query UI.
+ * _compute similarities_: Computes ensemble averaged similarity values for the similarity between a given reference clip and all other clips. A separate ensemble-averaged similarity is computed for each TSN stream (e.g. rgb and warped optical flow).
+ * _optimize weights_: In ensemble scoring possible matches, the similarities for different TSN streams are weighted differently. This function adjusts the weighting based on user feedback. It also adjusts the threshold score for matches vs. non-matches. 
+ * _compute score_: Computes scores for candidate matches using the similarities for the match and the scoring weights for each TSN stream.
+ * _select matches_: Randomly selects matches and near matches for user review, keeping the total less than or equal to the maximum number specified by the user in the Video Query UI.
  * _finalize_: If the user said to "Finalize" in the Existing Query screen, a final report is prepared as a csv file.
 
