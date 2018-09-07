@@ -1,30 +1,9 @@
 ### Steps
-1. [Set up environment variables](#set-up-environment-variables)
-2. [Build RGB and warped optical flow clips](#build_wof_clipspy)
-3. [Calculate features for video clips](#calcsig_wof_ensemblesh)
-4. [Load features and clips into the API database](#load_dbpy)
-
-### set up environment variables
-One way to set these is to execute 
- 
-```bash set_environ.sh``` in Linux or  
-```source set_environ.sh``` in MacOS,  
-
-using a set_environ.sh file in your local video-query-algorithms main directory. Here is an example of 
-a set_environ.sh file used for development:
-
-```
-#!/usr/bin/env bash
-export TSN_ROOT='/data/torres/temporal-segment-networks'
-export TSN_ENVIRON='TSN'
-export API_CLIENT_USERNAME='torres'
-export API_CLIENT_PASSWORD='fetorres'
-export BROKER_THREADING='True'
-export COMPUTE_EPS=.000003
-export RANDOM_SEED=73459912436
-```
-
-### build_wof_clips.py
+1. [Build RGB and warped optical flow clips](#build_wof_clipspy)
+2. [Calculate features for video clips](#calcsig_wof_ensemblesh)
+3. [Load features and clips into the API database](#load_dbpy)
+*******************
+### 1. build_wof_clips.py
 Run in the temporal segment networks directory within the [conda TSN environment](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment) (or equivalent virtualenv):
 ```bash
 cd TSN_ROOT
@@ -48,7 +27,7 @@ python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER --num_worker NUM_WORKER  -
 *	errors.log can be substituted with a more specific name.  The program will not overwrite an existing file.
 *	Frames per second: the default is 15 fps. Add ```--fps nn``` to the command line for different frame rates.
 
-### calcSig_wOF_ensemble.sh
+### 2. calcSig_wOF_ensemble.sh
 
 ```
 bash calcSig_wOF_ensemble.sh SRC_FOLDER_2 OUT_FOLDER_2 NUM_WORKER
@@ -65,7 +44,7 @@ bash calcSig_wOF_ensemble.sh SRC_FOLDER_2 OUT_FOLDER_2 NUM_WORKER
     * NUM_WORKER <= min(number of clips per video, number of CPU cores) is the guideline.
 
 
-### load_db.py
+### 3. load_db.py
 The API needs to be running for this program to work.  
 *load_db.py* loads the "video_clips" and "features" tables.  Normally src_dir is the same as OUT_FOLDER_2 from step 3.
 
