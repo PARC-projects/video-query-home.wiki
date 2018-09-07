@@ -25,7 +25,7 @@ bash scripts/calcSig_wOF_ensemble.sh stock-video-clips/ stock-video-clips_featur
 * Refer to the [API Wiki pages](https://github.com/PARC-projects/video-query-home/wiki/Api)
  for setting up and running the API server.
 
-### (iii) Load the features for the sample.mp4 video into the API database
+### (iii) Load the features for the stock video into the API database
 * From "video-query-algorithms/src/" on the algorithms server, run
 ```
 python load_db.py ../data/features/stock-video-clips_features/
