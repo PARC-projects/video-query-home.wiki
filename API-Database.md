@@ -30,12 +30,13 @@ python3 manage.py createsuperuser
 python3 manage.py loaddata 1-lookups
 ```
 
-5. In dev, you can seed some test data from our respository to get started. 
+### Loading Features
+
+For more information on loading the database with video clip deep learning Features, please head on over to the [Video Query Algorithms wiki](algorithms).
+
+### Development testing
+For testing during development, we have provided various fixtures. You can seed this test data from our respository by executing 
 
 ```bash
 python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
 ```  
-
-### Seeding Features
-
-For more information on seeding the database with Features, please head on over to the [Video Query Algorithms wiki](algorithms).
