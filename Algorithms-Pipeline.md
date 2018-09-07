@@ -26,11 +26,13 @@ Matches are determined from scores based on a weighted average of dot product si
 
 ### compute_matches.py
 
-For each round, computes matches for a reference video clip, and loads them into the API database. Incorporates the user feedback for all rounds after the initial one.  Calls compute_similarities, optimize_weights, and select_matches in the compute_similarities.py package. 
+For each round, computes matches for a reference video clip, and loads them into the API database. Incorporates the user feedback for all rounds after the initial one.  Uses the TargetClip, Ticket, and Hyperparameter classes. 
 
-### compute_similarities.py
+#### steps:
 
  * _compute_similarities_: Computes ensemble averaged similarity values for the similarity between a given reference clip and all other clips. A separate ensemble-averaged similarity is computed for each TSN stream (e.g. rgb and warped optical flow).
- * _optimize_weights_: In scoring possible matches, the similarities for different TSN streams are weighted differently. This function adjusts the weighting based on user feedback. It also adjusts the threshold score for matches vs. non-matches. 
+ * _optimize_weights_: In ensemble scoring possible matches, the similarities for different TSN streams are weighted differently. This function adjusts the weighting based on user feedback. It also adjusts the threshold score for matches vs. non-matches. 
  * _compute_score_: Computes scores for candidate matches using the similarities for the match and the scoring weights for each TSN stream.
  * _select_matches_: Randomly selects matches and near matches for user review, keeping the total less than or equal to the maximum number specified by the user in the Video Query UI.
+ * _finalize_: If the user said to "Finalize" in the Existing Query screen, a final report is prepared as a csv file.
+
