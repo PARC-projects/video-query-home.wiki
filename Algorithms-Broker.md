@@ -7,5 +7,5 @@ The processes that compute matches for a query operate on two different query st
 The broker requires the [API](https://github.com/fetorres/video-query-api) to be running.  The broker runs in python 3.
 
 ```bash
-python src\broker\broker.py
+python src\broker.py
 ```
