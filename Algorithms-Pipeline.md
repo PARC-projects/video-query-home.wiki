@@ -36,3 +36,5 @@ For each round, computes matches for a reference video clip, and loads them into
  * _select matches_: Randomly selects matches and near matches for user review, keeping the total less than or equal to the maximum number specified by the user in the Video Query UI.
  * _finalize_: If the user said to "Finalize" in the Existing Query screen, a final report is prepared as a csv file.
 
+
+***
