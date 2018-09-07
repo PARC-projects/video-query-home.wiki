@@ -1,6 +1,8 @@
 Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.  This video is a 30 frames per second video.
 
-### Preliminary Step: Create deep net features using Video Query Algorithms
+******************************
+### Preliminary Steps before using the browser application: 
+### (i)  Create deep net features using Video Query Algorithms
 #### Only needs to be done once for each video
 * If you have not already reviewed the Wiki pages for Video Query Algorithms, doing so now will make it easier to understand the following steps.
 * On an appropriate server enabled with GPU computing, put the sample video in a folder in the main TSN directory. In this example, we name the folder "stock-video/".  
@@ -9,49 +11,53 @@ Here is an example of how to use the Video Query web application.  It uses the s
 ``` 
 python tools/build_wof_clips.py stock-video/ stock-video-clips/ --num_worker 1 --new_width 340 --new_height 256 --fps 30 2>local/errors_stock_video.log 
 ```
-
+      For help, run `python tools/build_wof_clips.py --help`
 * Create features for the clips by running
 
 ```
 bash scripts/calcSig_wOF_ensemble.sh stock-video-clips/ stock-video-clips_features/ 32
 ```
+      32 is the number of CPU processes.  Reduce if your server has fewer CPU cores.
 
 * Move the "stock-video-clips_features/" directory, with all contents, to "video-query-algorithms/data/features/". 
 
-### 2. Start the Video Query API
+### (ii) Start the Video Query API
 * Refer to the [API Wiki pages](https://github.com/PARC-projects/video-query-home/wiki/Api)
  for setting up and running the API server.
 
-### 3. Load the features for the sample.mp4 video into the API database
+### (iii) Load the features for the sample.mp4 video into the API database
 * From "video-query-algorithms/src/" on the algorithms server, run
 ```
 python load_db.py ../data/features/stock-video-clips_features/
 ```
 The features and video clips for the sample video should now be in the database, as well as a record for the sample video.
 
-### 4. Start the Video Query Algorithms broker  
+### (iv) Start the Video Query Algorithms broker  
 ``` python broker.py```
 
-### 5. Start the Video Query Client web server and log in from a browser
+### (v) Start the Video Query Client web server 
 * Refer to the [Client Wiki pages](https://github.com/PARC-projects/video-query-home/wiki/Web-Client)
  for setting up and running the client web server.
+*******************************************
+## Example 
+### 1. Log in from a browser
 * In a browser, go to the URL for the web application, e.g. http://localhost:4200/ for a development server, and log in.
 
-### 4. Verify the sample video record
+### 2. Verify the sample video record
 * In the Client, click on "Admin" in the navigation bar at the top of the window. You may see a second login screen.  Go ahead and log in as Admin.
 * Then click on "Videos", and in the list of videos, click on "DowntownBrooklynDrive_480p". 
 * Change the path to "sample.mp4" to match the name of the video as provided in the Video Client repository. 
 * Click "Save".
 * Close the Django admin browser tab.
 
-### 5. Create a search set containing the sample video
+### 3. Create a search set containing the sample video
 * In the client browser tab, click on "Admin" in the navigation bar at the top of the window. 
 * Then click on "Search sets", and from the Search Set page click on "ADD SEARCH SET" near the top right corner.
 * Give the search set a name, e.g. "sample video", select the "DowntownBrooklynDrive_480p" video, enter a duration of 10 (for 10 seconds), and click on "Save".  
 * For this example, the search set will only contain one video.  In general, searches can be over multiple videos.
 * Close the Django admin browser tab.
 
-### 6. Start a new query
+### 4. Start a new query
 * Return to the browser tab for the web application.
 * Select "New Query"
 * Fill in the form as shown below. In this example, our intention is to find clips where the vehicle has stopped and has pedestrians walking in front. The development of this application was funded in part by the US Dept. of Transportation Federal Highway Administration, for whom safety when vehicles and pedestrians interact is an important part of their overall safety mission.  
@@ -61,7 +67,7 @@ The features and video clips for the sample video should now be in the database,
 * Note that the video goes to the reference time once it is entered. A user can either enter times or scroll through the video to select a reference time.
 * Once the New Query form is complete, click "Submit"
 
-### 7. Revise a query
+### 5. Revise a query
 * Click on "Existing" in the top navigation bar, or click on "Existing Queries" at the "Home" page, to go to the list of existing queries. Find the name "sample query" as entered in the New Query form above, and click on it. If the broker is done computing candidate matches, then a screen like the following screen should come up, except without the circles filled in:  
 
 **Round 1:**
@@ -71,7 +77,7 @@ The features and video clips for the sample video should now be in the database,
 * Follow the "?" tooltips to provide feedback on the candidate matches. In this example, we judged all 6 candidates to be valid matches of our intention in choosing the reference clip. The outer circles are colored green for suggested matches and red for suggested near-matches.  When the user selects "Valid" or "Invalid", the circles are filled with the appropriate color (green or red). Clicking on a circle brings the video to that clip.
 * When done with your feedback, click on "Submit".
 
-### 8. Repeat revisions of the query as needed
+### 6. Repeat revisions of the query as needed
 * The intention is to perform a small number of rounds, until most of the suggested matches (green circle) are valid and most of the near matches (red circle) are invalid.
 * Below are screen captures of the subsequent two rounds performed by us. See if you agree with our selections for Valid and Invalid matches.  
 
@@ -91,7 +97,7 @@ Chart 2 is a histogram view:
 Chart 3 is a tabular view - click on the tooltip (?) for more help:
 ![Chart 3](https://github.com/PARC-projects/video-query-home/raw/master/example/images/QueryRevise_Chart3.png) 
 
-### 9. Second example
+### 7. Second example
 * In this example, we want clips where a pedestrian is walking in front of the vehicle and the vehicle stays in motion. The application quickly converges on accurate scoring. See if you agree.  
 
 **Round 1:**  
