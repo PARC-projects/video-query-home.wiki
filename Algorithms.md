@@ -13,7 +13,7 @@ Video Query API uses Video Query Algorithms to search for and propose matching v
 
 #### Setup
 
-You will be required to set the following Environment Variables to run this project
+After cloning this repository, you will be required to set the following Environment Variables to run this project
 
 - API_CLIENT_USERNAME = a valid username for the API
 - API_CLIENT_PASSWORD = password for user API_CLIENT_USERNAME
@@ -24,6 +24,26 @@ You will be required to set the following Environment Variables to run this proj
   *  False: broker only checks once for jobs, then stops after executing any waiting jobs. Subsequent jobs won't be run until broker.py is manually run again, once per job.  This setting is for debugging.
 - COMPUTE_EPS = a small number, e.g. 0.000003
 - RANDOM_SEED = random integer for seeding the python random numbers. Setting this enables checking for reproducibility.  Example: "export RANDOM_SEED=73459912436"
+
+One way to set these is to execute 
+ 
+```bash set_environ.sh``` in Linux or  
+```source set_environ.sh``` in MacOS,  
+
+using a set_environ.sh file in your local video-query-algorithms main directory. Here is an example of 
+a set_environ.sh file used for development:
+
+```
+#!/usr/bin/env bash
+export TSN_ROOT='/data/torres/temporal-segment-networks'
+export TSN_ENVIRON='TSN'
+export API_CLIENT_USERNAME='your_username'
+export API_CLIENT_PASSWORD='your_password'
+export BROKER_THREADING='True'
+export COMPUTE_EPS=.000003
+export RANDOM_SEED=73459912436
+```
+
 
 #### Pages
 
