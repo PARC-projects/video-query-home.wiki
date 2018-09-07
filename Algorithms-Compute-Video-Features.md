@@ -1,8 +1,11 @@
 ### Steps
+0. [Set environment variables if not already set]
 1. [Build RGB and warped optical flow clips](#build_wof_clipspy)
 2. [Calculate features for video clips](#calcsig_wof_ensemblesh)
 3. [Load features and clips into the API database](#load_dbpy)
 *******************
+### 0. Set environment variables if not already set
+
 ### 1. build_wof_clips.py
 Run in the temporal segment networks directory within the [conda TSN environment](https://github.com/PARC-projects/video-query-algorithms/wiki/TSN-conda-environment) (or equivalent virtualenv):
 ```bash
