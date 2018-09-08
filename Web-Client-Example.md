@@ -1,4 +1,4 @@
-Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the Client video assets [folder](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos).  This video is a 30 frames per second video.
+Here is an example of how to use the Video Query web application.  It uses the DowntownBrooklynDrive_480p mp4 video in the Client video assets [folder](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos).  This video is a 30 frames per second video.
 
 1. [Preliminary Steps](#preliminary-steps-before-using-the-browser-application)
 2. [Example](#example)e
