@@ -1,5 +1,11 @@
 Here is an example of how to use the Video Query web application.  It uses the sample.mp4 video in the [Client video assets](https://github.com/PARC-projects/video-query-client-web/tree/master/file_store/videos) folder.  This video is a 30 frames per second video.
 
+1. [Preliminary Steps](#preliminary-steps-before-using-the-browser-application)
+2. [Example](#example)e
+
+[Webinar for using the browser application](https://connectdot.connectsolutions.com/ppb7yrg3enr9/?launcher=false&fcsContent=true&pbMode=normal)  (complements Example)<br/>
+[Webinar for setting up the software servers](https://connectdot.connectsolutions.com/pyhbmqwiswyc/?launcher=false&fcsContent=true&pbMode=normal) (complements Preliminary Steps)
+
 ******************************
 ### Preliminary Steps before using the browser application: 
 ### (i)  Create deep net features using Video Query Algorithms
