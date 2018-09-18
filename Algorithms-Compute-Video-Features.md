@@ -32,7 +32,10 @@ cd TSN_ROOT
 ```
 Run build_wof_clips.py:
 ```bash
-python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER --num_worker NUM_WORKER  --new_width 340 --new_height 256 2>local/errors.log
+python tools/build_wof_clips.py SRC_FOLDER OUT_FOLDER 
+   --num_worker NUM_WORKER  
+   --new_width 340
+   --new_height 256 2>local/errors.log
 ```
 
 *	SRC_FOLDER
