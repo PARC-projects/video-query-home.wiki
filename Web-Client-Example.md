@@ -64,7 +64,7 @@ The features and video clips for the sample video should now be in the database,
 
 ![New Query screen](https://github.com/PARC-projects/video-query-home/raw/master/example/images/NewQuery.png)  
 
-* Note that the video goes to the reference time once it is entered. A user can either enter times or scroll through the video to select a reference time.
+* Note that the video goes to the reference time once it is entered. A user can either enter different times or scroll through the video to investigate different possible reference clips. Remember to enter the time of the clip you choose, even if you have already scrolled to the clip.
 * Target bootstrapping is still in the experimental stage. If you click to enable this feature, then the target is modified during each query revision to be an "average" of sorts of all validated matching clips. For this example, we are leaving this option unclicked.
 * Once the New Query form is complete, click "Submit"
 
