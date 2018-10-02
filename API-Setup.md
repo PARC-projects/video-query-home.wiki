@@ -14,6 +14,7 @@ pip install django-filter
 pip install django-cors-headers
 pip install psycopg2
 pip install coreapi
+pip install Pillow
 pip install markdown       # Markdown support for the browsable API.
 ```
 
