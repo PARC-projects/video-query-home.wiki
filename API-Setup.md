@@ -11,6 +11,8 @@ Start by installing the following packages.
 pip install django
 pip install djangorestframework
 pip install django-filter
+pip install django-cors-headers
+pip install psycopg2
 pip install markdown       # Markdown support for the browsable API.
 ```
 
