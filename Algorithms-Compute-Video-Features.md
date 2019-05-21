@@ -97,4 +97,4 @@ optional arguments:
 ```
 For example, to load all the features for the stock video ("DowntownBrooklynDrive_480p") provided in the video-query-algorithms GitHub repository, execute (note: only works in python 3.6 and higher because of changes in os.scandir):
 ```bash
-python load_db.py ../data/features/stock-video-clips_features
+python load_db.py ../data/features/stock-video-clips_features --base_url "<api url>"
