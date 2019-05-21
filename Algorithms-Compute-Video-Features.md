@@ -95,6 +95,6 @@ optional arguments:
   --base_url BASE_URL   url for video query api, default="http://127.0.0.1:8000/"
 
 ```
-For example, to load all the features for the stock video ("DowntownBrooklynDrive_480p") provided in the video-query-algorithms GitHub repository, execute:
+For example, to load all the features for the stock video ("DowntownBrooklynDrive_480p") provided in the video-query-algorithms GitHub repository, execute (note: only works in python 3.6 and higher because of changes in os.scandir):
 ```bash
 python load_db.py ../data/features/stock-video-clips_features
