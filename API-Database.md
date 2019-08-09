@@ -17,17 +17,30 @@ remove a migration after cloning our repository.)
 python3 manage.py makemigrations
 python3 manage.py migrate
 ```
+or
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
 
 3. Create a Django [superuser](https://docs.djangoproject.com/en/2.0/intro/tutorial02/#creating-an-admin-user)
 
 ```bash
 python3 manage.py createsuperuser
 ```
+or
+```bash
+python manage.py createsuperuser
+```
 
 4. Regardless if you are deploying in dev or production, run the following fixture to load lookup tables. 
 
 ```bash
 python3 manage.py loaddata 1-lookups
+```
+or
+```bash
+python manage.py loaddata 1-lookups
 ```
 
 ### Loading Features
@@ -39,5 +52,9 @@ For testing during development, we have provided various fixtures. The data in t
 
 ```bash
 python3 manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
+```  
+or
+```bash
+python manage.py loaddata 2-dev-video 3-dev-search-set 4-dev-query 5-dev-results 6-dev-features 7-dev-video-clip
 ```  
 [Expected "Existing Query" results using dev test fixtures](https://github.com/PARC-projects/video-query-home/wiki/Expected-%22Existing-Query%22-results-using-dev-test-fixtures)
