@@ -20,16 +20,17 @@ pip install markdown       # Markdown support for the browsable API.
 
 Additional required packages, which will be flagged if missing when attempting to build the API:
 
+
 | Package|Version|
 | ------------- |:-------------:|
-|Django	|2.0.5|
-|Markdown|2.6.11|
-|Pillow|5.1.0|
-|django-cors-headers|2.2.0|
-|django-filter|1.1.0|
-|djangorestframework|3.8.2|
-|psycopg2|2.7.4|
-|pytz|2018.4|
+|Django	|2.2.4|
+|Markdown|3.1.1|
+|Pillow|6.1.0|
+|django-cors-headers|3.0.2|
+|django-filter|2.2.0|
+|djangorestframework|3.10.2|
+|psycopg2|2.8.3|
+|pytz|2019.2|
 |coreapi|2.3.3|
 |pygments|2.2.0|
 
