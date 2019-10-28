@@ -39,3 +39,4 @@ Then follow the instructions below for setting up and running each server:
 - [Docker](Docker)
   - [Web Client](Docker-Web-Client)
   - [API & Database](Docker-API-&-Database)
+  - [Algorithms](Docker-Algorithms)
