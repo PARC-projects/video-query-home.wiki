@@ -31,3 +31,5 @@ npm run build:docker
 ```bash
 npm run start:docker
 ```
+
+Once the container is running, the application is exposed at `http://localhost:300`
