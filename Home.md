@@ -36,3 +36,6 @@ Then follow the instructions below for setting up and running each server:
   - [Database](Algorithms-Database)
   - [Conda](Algorithms-Conda)
   - [Broker](Algorithms-Broker)
+- [Docker](Docker)
+  - [Web Client](Docker-Web-Client)
+  - [API & Database](Docker-API-&-Database)
