@@ -1,4 +1,4 @@
-The Web Client application is served in an NGINX container. It is recommended that you either update the provided [nginx.conf](https://github.com/PARC-projects/video-query-client-web/blob/master/nginx.conf) prior to building the container, or you proxy external traffic coming from your own web-server to exposed endpoint provided by the container. 
+The Web Client application is served in an NGINX container. It is recommended that you either update the provided [nginx.conf](https://github.com/PARC-projects/video-query-client-web/blob/master/nginx.conf) prior to building the container to suit your deployment needs, or you proxy external traffic coming from your own web-server to exposed endpoint provided by the container. 
 
 1. Build the application
 
