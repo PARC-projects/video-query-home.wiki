@@ -1,23 +1,24 @@
 The API is served by [Gunicorn](https://gunicorn.org/) and proxied to [NGNIX](https://www.nginx.com/) for client consumption. It is recommended that you either update the provided [nginx.conf](https://github.com/PARC-projects/video-query-api/blob/master/nginx/nginx.conf) prior to building the container to suit your deployment needs, or you proxy external traffic coming from your own web-server to exposed endpoint provided by the container.  
-  
-Note: src/entrypoint.sh needs to be executable. In some cases, after cloning the github repository it is necessary to turn on execution using ```sudo chmod +x src/entrypoint.sh```.
 
-1. Build the docker containers
+#### 1. Build the docker containers
 
 ```bash
 docker-compose build
 ```
 
-2. Run containers
+#### 2. Run containers
 
 ```bash
 docker-compose up
 ```
 
-3. Create superuser if one does not already exist (use a separate terminal)
+#### 3. Create superuser if one does not already exist (use a separate terminal)
 ```bash
 docker-compose run --no-deps web python manage.py createsuperuser
 ``` 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Follow the prompts to create an application admin user.  
   
-Once the container is running, the application is exposed at `http://localhost:1337`
+#### Once the container is running, the application is exposed at `http://localhost:1337` . 
+  
+  
+Note: src/entrypoint.sh needs to be executable. In some cases, after cloning the github repository it is necessary to turn on execution using ```sudo chmod +x src/entrypoint.sh```.
