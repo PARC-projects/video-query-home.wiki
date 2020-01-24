@@ -12,7 +12,7 @@ docker-compose build
 docker-compose up
 ```
 
-3. Create user
+3. Create user (in a separate terminal)
 ```bash
 docker-compose run --no-deps web python manage.py createsuperuser
 ``` 
