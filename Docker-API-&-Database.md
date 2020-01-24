@@ -12,4 +12,9 @@ docker-compose build
 docker-compose up
 ```
 
+3. Create user
+```bash
+docker-compose run --no-deps web python manage.py createsuperuser
+```
+
 Once the container is running, the application is exposed at `http://localhost:1337`
