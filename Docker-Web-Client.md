@@ -6,7 +6,7 @@ The Web Client application is served in an [NGNIX](https://www.nginx.com/) conta
 ng build --prod 
 ```
 
-2. Build the docker containers
+2. Build the docker image
 
 ```bash
 docker-compose build
