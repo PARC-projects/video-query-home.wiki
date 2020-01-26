@@ -18,7 +18,7 @@ docker-compose run --no-deps web python manage.py createsuperuser
 ``` 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Follow the prompts to create an application admin user.  
   
-#### Once the container is running, the application is exposed at `http://localhost:1337` . 
+#### Once the container is running, the application is exposed at [http://localhost:1337](http://localhost:1337). 
   
   
-Note: src/entrypoint.sh needs to be executable. In some cases, after cloning the github repository it is necessary to turn on execution using ```sudo chmod +x src/entrypoint.sh```.
+Note: src/entrypoint.sh needs to be executable. In some cases, after cloning the github repository the executable bit may not be set. In such cases, turn on execution using ```sudo chmod +x src/entrypoint.sh```.
