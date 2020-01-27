@@ -44,16 +44,18 @@ Before using the containers, make sure that the trained models and prototxt file
 ```docker build --file Load_DB_Dockerfile -t avq_load_db .``` 
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name <name, optional> -v <folder with videos>:/video_data avq_load_db
+  docker run -it --name <name, optional> -v <folder with video collections>:/video_data avq_load_db
    ```  
-  where ```<folder with videos>``` is the path of the folder containing your video collection and the video features computed in step 1 above. It should have a subdirectory for videos and a separate subdirectory for video fatures. 
+  where ```<folder with video collections>``` is the path of the folder containing your video collections and the video features computed in step 1 above. It should have subdirectories for videos and a separate subdirectory for video features. 
    ```
-  <folder with videos>
-    |--videos
+  <folder with video collections>
+    |--video_collection_1
       |--video1.mp4
       |--video2.mp4
-      etc.
-   |--video_features
+    |--video_collection_2
+      |--video3.mp4
+      |--video4.mp4
+    |--video_features
    ```  
 
 * From within the container, follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
