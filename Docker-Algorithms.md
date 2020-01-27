@@ -42,18 +42,24 @@ Before using the containers, make sure that the trained models and prototxt file
 
 * Build the image for this container from the main video-query-algorithms/ folder:  
 ```docker build --file Load_DB_Dockerfile -t avq_load_db .``` 
+* Verify the user-defined docker network video-query-api_default exists:  
+  ```docker network ls```
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name <name, optional> -v <folder with video features>:/video_data --network="host" avq_load_db
+  docker run -it --rm --name avq_load_db -v <folder with video features>:/video_data --network video-query-api_default avq_load_db
    ```  
-  where ```<folder with video features>``` is the path of the folder containing the deep net features computed in step 1 above. It should have subdirectories for videos and separate subdirectories for each set of video features. (Video features computed by means other than step 1 can also be loaded using this Docker procedure.)
+  where ```<folder with video features>``` is the path of the folder containing the deep net features computed in step 1 above. It should have subdirectories for videos and separate subdirectories for each set of video features. (Video features computed by means other than step 1 can also be loaded using the Load_DB container.)
 
-* From within the container, ```cd /code/src``` and follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
-[3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy).  Notes: currently the permissions vis-a-vis the docker api are not allowing a connection. Also, the environment variables for the API user and password have to be set first.
+* From within the container, execute   
+   ```
+  cd /code/src
+  export API_CLIENT_USERNAME=<api username>
+  export API_CLIENT_PASSWORD=<api password>
+   ```  
+  Then follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
+[3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy).
 
 * Exit the container. 
-
-* For subsequent sessions restart the container using ```docker start -it <container name>```
 
 ### 3. Broker container
 
