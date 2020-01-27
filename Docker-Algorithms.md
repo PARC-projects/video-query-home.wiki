@@ -16,12 +16,15 @@ Before using the containers, make sure that the trained models and prototxt file
    ```
   docker run -it --name <name, optional> --runtime=nvidia -v <folder with videos>:/video_data avq_compute_dnn_features
    ```  
-  where ```<folder with videos>``` is the path of the folder containing your video collection. It should have a subdirectory that contains the videos. 
+  where ```<folder with video collections>``` is the path of the folder containing your video collections. It should have subdirectories that contain the videos. 
    ```
-  <folder with videos>
-    |--videos
+  <folder with video collections>
+    |--video_collection_1
       |--video1.mp4
       |--video2.mp4
+    |--video_collection_2
+      |--video3.mp4
+      |--video4.mp4
       etc.
    ```  
    File and subdirectory names cannot contain spaces. If necessary, execute 
