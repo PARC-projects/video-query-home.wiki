@@ -11,6 +11,11 @@ docker-compose build
 ```bash
 docker-compose up
 ```
+Verify that the user-defined Docker network named 'video-query-api_default' has the api-web at 172.22.0.3:
+```
+docker network inspect video-query-api_default
+```
+This IP address must match an entry for ALLOWED_HOSTS in settings.py.
 
 #### 3. Create superuser if one does not already exist (use a separate terminal)
 ```bash
