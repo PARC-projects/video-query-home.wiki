@@ -44,7 +44,7 @@ Before using the containers, make sure that the trained models and prototxt file
 ```docker build --file Load_DB_Dockerfile -t avq_load_db .``` 
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name <name, optional> -v <folder with video features>:/video_data avq_load_db
+  docker run -it --name <name, optional> -v <folder with video features>:/video_data --network="host" avq_load_db
    ```  
   where ```<folder with video features>``` is the path of the folder containing the deep net features computed in step 1 above. It should have subdirectories for videos and separate subdirectories for each set of video features. (Video features computed by means other than step 1 can also be loaded using this Docker procedure.)
 
