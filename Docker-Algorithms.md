@@ -14,7 +14,7 @@ Before using the containers, make sure that the trained models and prototxt file
 ```docker build -t avq_compute_dnn_features .``` 
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name <name, optional> --runtime=nvidia -v <folder with videos>:/video_data avq_compute_dnn_features
+  docker run -it --name <name, optional> --runtime=nvidia -v <folder with video collections>:/video_data avq_compute_dnn_features
    ```  
   where ```<folder with video collections>``` is the path of the folder containing your video collections. It should have subdirectories that contain the videos. 
    ```
