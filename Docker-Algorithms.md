@@ -44,19 +44,9 @@ Before using the containers, make sure that the trained models and prototxt file
 ```docker build --file Load_DB_Dockerfile -t avq_load_db .``` 
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name <name, optional> -v <folder with video collections>:/video_data avq_load_db
+  docker run -it --name <name, optional> -v <folder with video features>:/video_data avq_load_db
    ```  
-  where ```<folder with video collections>``` is the path of the folder containing your video collections and the video features computed in step 1 above. It should have subdirectories for videos and a separate subdirectory for video features. 
-   ```
-  <folder with video collections>
-    |--video_collection_1
-      |--video1.mp4
-      |--video2.mp4
-    |--video_collection_2
-      |--video3.mp4
-      |--video4.mp4
-    |--video_features
-   ```  
+  where ```<folder with video features>``` is the path of the folder containing the deep net features computed in step 1 above. It should have subdirectories for videos and separate subdirectories for each set of video features. (Video features computed by means other than step 1 can also be loaded using this Docker procedure.)
 
 * From within the container, follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
 [3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy). 
@@ -65,7 +55,7 @@ Before using the containers, make sure that the trained models and prototxt file
 
 * For subsequent sessions restart the container using ```docker start -it <container name>```
 
-### 2. Broker container
+### 3. Broker container
 
 * In broker.py, set BASE_URL to the url for the API.
 
