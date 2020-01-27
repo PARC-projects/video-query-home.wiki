@@ -48,7 +48,7 @@ Before using the containers, make sure that the trained models and prototxt file
    ```  
   where ```<folder with video features>``` is the path of the folder containing the deep net features computed in step 1 above. It should have subdirectories for videos and separate subdirectories for each set of video features. (Video features computed by means other than step 1 can also be loaded using this Docker procedure.)
 
-* From within the container, follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
+* From within the container, ```cd /code/src``` and follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
 [3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy).  Notes: currently the permissions vis-a-vis the docker api are not allowing a connection. Also, the environment variables for the API user and password have to be set first.
 
 * Exit the container. 
