@@ -68,7 +68,7 @@ Before using the containers, make sure that the trained models and prototxt file
 * The broker does not use GPU computing (yet!), so it can be run from a server with only cpu resources.  
 
 * Build the image for this container from the main video-query-algorithms/ folder:  
-```docker build --file Load_DB_Dockerfile -t avq_broker```
+```docker build --file Load_DB_Dockerfile -t avq_broker .```
 
 * Start up a new container in interactive mode:
    ```
