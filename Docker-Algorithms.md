@@ -57,7 +57,7 @@ Before using the containers, make sure that the trained models and prototxt file
   export API_CLIENT_PASSWORD=<api password>
    ```  
   Then follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
-[3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy).
+[3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy), using ```http://video-query-api:8001``` for the api url.
 
 * Exit the container. 
 
