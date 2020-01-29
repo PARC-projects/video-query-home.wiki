@@ -56,18 +56,39 @@ Before using the containers, make sure that the trained models and prototxt file
   export API_CLIENT_USERNAME=<api username>
   export API_CLIENT_PASSWORD=<api password>
    ```  
-  Then follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
+* Then follow the documentation at [Compute Video Features](Algorithms-Compute-Video-Features) for step  
 [3. load_db.py](https://github.com/PARC-projects//video-query-home/wiki/Algorithms-Compute-Video-Features#3-load_dbpy), using ```http://video-query-api:8001``` for the api url.
 
 * Exit the container. 
 
 ### 3. Broker container
 
-* In broker.py, set BASE_URL to the url for the API.
+* In broker.py, set BASE_URL to ```http://video-query-api:8001```
+
+* The broker does not use GPU computing (yet!), so it can be run from a server with only cpu resources.  
 
 * Build the image for this container from the main video-query-algorithms/ folder:  
-```docker build --file Broker_Dockerfile -t avq_broker .``` 
-* Start up a new container:
+```docker build --file Load_DB_Dockerfile -t avq_broker```
+
+* Start up a new container in interactive mode:
    ```
-  docker run avq_broker
+  docker run -it --name avq_broker --network video-query-api_default avq_load_db
    ```  
+* From within the container, execute   
+   ```
+  cd /code/src
+  export API_CLIENT_USERNAME=<api username>
+  export API_CLIENT_PASSWORD=<api password>
+  export BROKER_THREADING='True'
+  export COMPUTE_EPS=.000003
+  export RANDOM_SEED=None
+   ``` 
+* Start the broker in background mode:  
+   ```
+  nohup python src/broker.py &
+   ```  
+  
+* Exit the container without stopping it:  
+   ```
+  CTRL^P CTRL^Q
+   ```
