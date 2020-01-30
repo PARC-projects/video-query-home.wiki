@@ -85,7 +85,7 @@ Before using the containers, make sure that the trained models and prototxt file
    ``` 
 * Start the broker in background mode:  
    ```
-  nohup python src/broker.py &
+  nohup python broker.py &
    ```  
   
 * Exit the container without stopping it:  
