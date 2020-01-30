@@ -72,7 +72,7 @@ Before using the containers, make sure that the trained models and prototxt file
 
 * Start up a new container in interactive mode:
    ```
-  docker run -it --name avq_broker --network video-query-api_default avq_load_db
+  docker run -it --name avq_broker --network video-query-api_default avq_broker
    ```  
 * From within the container, execute   
    ```
